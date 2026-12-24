@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Christmas Tree</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🎄 Decorate Your Christmas Tree</h1>
+<p>Choose a decoration and tap the tree. Drag to move it, or tap it to remove it.</p>
+<div class="layout">
+<svg id="tree" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg"></svg>
+<div class="panel">
+  <div id="tabs" class="grid"></div>
+  <div id="choices" class="grid"></div>
+</div>
+</div>
+<div class="row">
+  <button id="lights">Lights: On</button>
+  <button id="snow">Snow: On</button>
+  <button id="random">✨ Surprise me</button>
+  <button id="save">📷 Save picture</button>
+  <button id="undo">Undo</button>
+  <button id="clear">Clear</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

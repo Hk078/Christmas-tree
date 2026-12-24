@@ -1,0 +1,24 @@
+body { margin:0; background:linear-gradient(#0b1d3a,#17406a); color:#fff; font-family:Georgia,serif; text-align:center; overflow-x:hidden; }
+  h1 { margin:12px 8px 0; }
+  p { margin:6px; }
+  svg { width:min(440px,96vw); cursor:crosshair; touch-action:none; }
+  .row { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:8px; }
+  button, select, label { font:inherit; padding:8px 12px; border-radius:8px; border:2px solid #fff6; background:#ffffff1a; color:#fff; cursor:pointer; }
+  button.active { background:#b3202a; border-color:#ffd54a; }
+  option { color:#000; }
+  .light.on { animation:blink 1s infinite alternate; }
+  .light.on:nth-of-type(even) { animation-delay:.5s; }
+  @keyframes blink { from { opacity:.3 } to { opacity:1; filter:drop-shadow(0 0 6px #fff) } }
+  .flake { position:fixed; top:-20px; pointer-events:none; animation:fall linear infinite; }
+  @keyframes fall { to { transform:translateY(105vh) rotate(360deg) } }
+  .row[hidden] { display:none; }
+  .panel { width:min(460px,94vw); margin:8px auto; padding:8px; background:#0c1a30; border-radius:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(80px,1fr)); gap:6px; margin:6px 0; }
+  .grid button, .grid label { font-size:13px; padding:6px 2px; }
+  .grid svg { display:block; width:44px; height:44px; margin:0 auto; cursor:pointer; }
+  .grid input { display:block; width:44px; height:44px; margin:0 auto; }
+  #tabs button.active { background:#f2c94c; color:#222; }
+  .layout { display:flex; justify-content:center; align-items:flex-start; gap:16px; padding:0 8px; }
+  .layout > svg { flex:1; min-width:0; max-width:520px; }
+  .layout > .panel { flex:0 1 440px; margin:8px 0; }
+  @media (max-width:700px) { .layout { flex-direction:column; align-items:center; } .layout > svg { flex:none; width:96vw; } .layout > .panel { flex:none; width:94vw; } }
